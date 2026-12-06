@@ -3,21 +3,21 @@ local M = {}
 function M.setup()
 	require("base16-colorscheme").setup({
 		base00 = "#000000",
-		base01 = "#200809",
-		base02 = "#2e0f10",
-		base03 = "#716261",
-		base04 = "#b6afaf",
+		base01 = "#1e0b07",
+		base02 = "#2c130d",
+		base03 = "#716561",
+		base04 = "#b6b0af",
 		base05 = "#f3f2f2",
 		base06 = "#f3f2f2",
 		base07 = "#f3f2f2",
 		base08 = "#fd4663",
-		base09 = "#e8e64a",
-		base0A = "#e8954a",
-		base0B = "#eb6063",
-		base0C = "#f1ef8e",
-		base0D = "#f18e90",
-		base0E = "#f1bd8e",
-		base0F = "#716261",
+		base09 = "#bed65c",
+		base0A = "#d6b25c",
+		base0B = "#e47f67",
+		base0C = "#d8e996",
+		base0D = "#eca493",
+		base0E = "#e9d096",
+		base0F = "#716561",
 	})
 end
 
